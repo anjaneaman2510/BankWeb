@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SecureBank</string>
+    <string name="title_activity_main">SecureBank</string>
+    <string name="package_name">com.securebank.app</string>
+    <string name="custom_url_scheme">com.securebank.app</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "appId": "com.securebank.app",
+  "appName": "SecureBank",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
